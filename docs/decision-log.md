@@ -17,3 +17,4 @@
 | D11 | Score tapped decisions by fixed rules (tree 40, CPO defence 60); own-words practice is unscored | Consistent without AI; a blank answer box stalled the first player | Measures judgement between options, not original thinking. Does not yet use the 7-dimension rubric | AI grading passes its test | Proposed |
 | D12 | Save progress in the browser until accounts exist | Lets the owner play now | Progress does not follow the player to another device | Others start playing | Proposed |
 | D13 | Build worlds in order, 1 to 8. A world opens when the previous boss is beaten | Owner's choice | Fintech depth comes seventh | Owner wants fintech practice sooner | Accepted |
+| D14 | World 3 replaces the tree with a budget plan. The first run counts, scored against the best possible plan; breaking a limit halves it | Practises trade-offs and adds variety | Effects are invented and simplified | Players find the results unrealistic | Accepted |
