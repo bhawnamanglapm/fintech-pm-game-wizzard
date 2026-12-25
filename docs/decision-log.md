@@ -1,0 +1,15 @@
+# Decision log
+
+**Proposed** decisions need the owner's approval. **Accepted** decisions came from the owner. To change one, add a new entry that replaces it.
+
+| ID | Decision | Why | Trade-off | Reconsider if | Status |
+|---|---|---|---|---|---|
+| D1 | Progress by exit gates, with no due dates or time estimates | Owner's request | Harder to forecast completion | Others start to depend on delivery | Accepted |
+| D2 | Treat the original specification as the vision, not the first release | The core loop is unproven | Most features wait | The first skill passes its gate | Proposed |
+| D3 | Build for one user first: the owner | Fast, honest feedback | May overfit to one person | Others ask to use it | Proposed |
+| D4 | Test AI grading before building the app | The product's value depends on trusted scores | Visible progress comes later | Never skip; retest if the model or rubric changes | Proposed |
+| D5 | Start with the Product Thinking skill | It opens World 1 and underpins later skills | Does not test fintech depth early | The diagnostic shows it is already strong | Proposed |
+| D6 | Keep the pass mark at 85; show 75–84 as "Competent, not yet passed" | The specification calls 75–84 competent but sets the pass mark at 85 | Some learners may find it harsh | Human graders rarely give strong answers 85+ | Proposed |
+| D7 | AI scores each dimension with quoted evidence; code calculates totals and pass or fail | Transparent and consistent arithmetic | More work than a single AI score | Dimension scores prove unreliable | Proposed |
+| D8 | Make no score when AI is unavailable; save the answer as "awaiting evaluation" | Avoids invented results | Learner may have to wait | A reliable non-AI method exists | Proposed |
+| D9 | Replace the 90-day campaign with a self-paced path | Follows from D1; mastery matters more than time spent | Less external pressure to continue | Learner loses momentum | Proposed |
