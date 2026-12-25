@@ -13,3 +13,6 @@
 | D7 | AI scores each dimension with quoted evidence; code calculates totals and pass or fail | Transparent and consistent arithmetic | More work than a single AI score | Dimension scores prove unreliable | Proposed |
 | D8 | Make no score when AI is unavailable; save the answer as "awaiting evaluation" | Avoids invented results | Learner may have to wait | A reliable non-AI method exists | Proposed |
 | D9 | Replace the 90-day campaign with a self-paced path | Follows from D1; mastery matters more than time spent | Less external pressure to continue | Learner loses momentum | Proposed |
+| D10 | Build the playable game now; test AI grading later. Replaces D4 | Owner asked to focus on making the game | The main grading risk stays open | Before any AI score affects XP | Accepted |
+| D11 | Score tapped decisions by fixed rules (tree 40, CPO defence 60); own-words practice is unscored | Consistent without AI; a blank answer box stalled the first player | Measures judgement between options, not original thinking. Does not yet use the 7-dimension rubric | AI grading passes its test | Proposed |
+| D12 | Save progress in the browser until accounts exist | Lets the owner play now | Progress does not follow the player to another device | Others start playing | Proposed |
